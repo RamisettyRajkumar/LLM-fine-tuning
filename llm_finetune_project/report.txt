@@ -1,0 +1,19 @@
+Short Report (2-3 mins script)
+------------------------------
+Approach taken:
+- Selected a small open-source causal LM (distilgpt2) for efficiency.
+- Created ~1200 synthetic customer-support instruction-response pairs to simulate domain data.
+- Used Hugging Face Datasets & Transformers for data loading and training.
+- Applied PEFT (LoRA) to fine-tune only low-rank adapters, reducing GPU memory and training cost.
+- Provided evaluation scripts using BLEU and ROUGE and a Gradio demo for quick inference.
+
+Challenges faced:
+- Real datasets often have more diversity; synthetic data limits generalization.
+- Resource constraints: larger models need GPUs; LoRA helps but still requires GPU for reasonable speed.
+- Prompt formatting and tokenization issues require iterative tuning.
+
+Future improvements:
+- Collect/clean real customer support transcripts (~5k+ samples).
+- Use better prompt engineering and longer fine-tuning runs.
+- Evaluate with human annotators and deploy via FastAPI with authentication.
+

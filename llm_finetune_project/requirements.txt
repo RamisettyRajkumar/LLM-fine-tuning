@@ -1,0 +1,14 @@
+transformers>=4.30.0
+datasets
+torch
+accelerate
+peft
+bitsandbytes
+evaluate
+rouge_score
+nltk
+gradio
+fastapi
+uvicorn
+sentencepiece
+safetensors
